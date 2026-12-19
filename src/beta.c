@@ -17,7 +17,7 @@ int main(void) {
 	double total = (temp - 32) * 5.0 / 9.0;
 	double total_fix = total - 1;
 	//before total_fix removes 1 from the total, it is off by 1
-	printf("%lf\n", total_fix);
+	printf("%.2lf - %.2lf\n", total_fix, total);
     } else if (choice == 2) {
 	printf("TEMP: ");
 	scanf("%lf", &temp);
@@ -25,7 +25,7 @@ int main(void) {
 	double total = (temp * 9.0 / 5.0) + 32;
 	double total_fix = total - 1;
 	//before total_fix removes 1 from the total, it is off by 1
-	printf("%lf\n", total_fix);
+	printf("%.2lf - %.2lf\n", total_fix, total);
     } else {
 	puts("INVALID.");
     }
